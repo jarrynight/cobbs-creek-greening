@@ -48,6 +48,15 @@ a.footer-link:hover { color: #F0C178; }
   div[style*="gap: 40px"] { gap: 24px !important; }
   table { font-size: 15px !important; }
 }
+
+/* Project timeline: one continuous line; vertical on phones */
+@media (max-width: 760px) {
+  .tl { grid-template-columns: 1fr !important; }
+  .tl-item { position: relative; padding-left: 44px !important; padding-bottom: 30px !important; }
+  .tl-track { position: absolute !important; left: 0; top: 0; bottom: 0; width: 26px; height: auto !important; margin: 0 !important; }
+  .tl-seg { left: 11px !important; right: auto !important; top: 6px !important; bottom: -6px; width: 4px !important; height: auto !important; }
+  .tl-seg-future { background: repeating-linear-gradient(180deg, #AAB4B0 0 10px, transparent 10px 16px) !important; }
+}
 </style>
 </head>
 <body>
@@ -57,7 +66,7 @@ a.footer-link:hover { color: #F0C178; }
   <div style="background: #0E4D52; color: #FFFFFF">
     <div style="max-width: 1160px; margin: 0 auto; padding: 11px 32px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between">
       <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase">Official project site</p>
-      <p style="margin: 0; font-size: 13px; color: #8FBDBC">Last updated November 24, 2026</p>
+      <p style="margin: 0; font-size: 13px; color: #8FBDBC">Last updated December 1, 2026</p>
     </div>
   </div>
 
@@ -70,7 +79,7 @@ a.footer-link:hover { color: #F0C178; }
       <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 2px">
         <a href="index.html" style="color: #0E4D52; text-decoration: none; font-size: 15px; font-weight: 700; padding: 13px 13px">Home</a>
         <a href="about.html" aria-current="page" style="color: #0E4D52; text-decoration: none; font-size: 15px; font-weight: 700; padding: 13px 13px; box-shadow: inset 0 -4px 0 #9C6309">About</a>
-        <a href="apply.html" style="color: #0E4D52; text-decoration: none; font-size: 15px; font-weight: 700; padding: 13px 13px">Apply</a>
+        <a href="team.html" style="color: #0E4D52; text-decoration: none; font-size: 15px; font-weight: 700; padding: 13px 13px">Our team</a>
         <a href="meetings.html" style="color: #0E4D52; text-decoration: none; font-size: 15px; font-weight: 700; padding: 13px 13px">Meetings</a>
       </nav>
     </div>
@@ -91,8 +100,72 @@ a.footer-link:hover { color: #F0C178; }
     </div>
   </div>
 
+  <!-- Project timeline -->
+  <div id="timeline" style="background: #FFFFFF; border-top: 3px solid #0E4D52; border-bottom: 3px solid #0E4D52">
+    <div style="max-width: 1160px; margin: 0 auto; padding: 52px 32px 56px">
+      <h2 style="margin: 0 0 14px; font-family: Archivo, sans-serif; font-size: 36px; line-height: 1.06; font-weight: 800; letter-spacing: -0.03em">Project timeline</h2>
+      <p style="margin: 0 0 40px; font-size: 19px; line-height: 1.6; color: #3E4D49">The Greening Plan is an 18-month project. Dates for 2027 are estimates and will be set with the planning team once it is hired.</p>
+      <ol class="tl" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 0">
+        <li class="tl-item" style="min-width: 0">
+          <p style="margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #566560">Aug&ndash;Oct 2026</p>
+          <div class="tl-track" style="position: relative; height: 26px; margin: 12px 0 18px">
+            <span class="tl-seg" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 11px; height: 4px; background: #0E4D52"></span>
+            <span aria-hidden="true" style="position: absolute; left: 0; top: 4px; width: 18px; height: 18px; border-radius: 50%; background: #0E4D52"></span>
+          </div>
+          <div style="padding-right: 24px">
+            <h3 style="margin: 0 0 10px; font-family: 'Public Sans', system-ui, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.2">Getting started</h3>
+            <p style="margin: 0; font-size: 15.5px; line-height: 1.55; color: #3E4D49">The Steering Committee formed and first met. Neighbors came to the first community information session on August 25.</p>
+          </div>
+        </li>
+        <li class="tl-item" style="min-width: 0">
+          <p style="margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #566560">Oct&ndash;Nov 2026</p>
+          <div class="tl-track" style="position: relative; height: 26px; margin: 12px 0 18px">
+            <span class="tl-seg" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 11px; height: 4px; background: #0E4D52"></span>
+            <span aria-hidden="true" style="position: absolute; left: 0; top: 4px; width: 18px; height: 18px; border-radius: 50%; background: #0E4D52"></span>
+          </div>
+          <div style="padding-right: 24px">
+            <h3 style="margin: 0 0 10px; font-family: 'Public Sans', system-ui, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.2">Building the team</h3>
+            <p style="margin: 0; font-size: 15.5px; line-height: 1.55; color: #3E4D49">Liaison nominations closed November 16. Consultant proposals closed November 23. Partners with active greening grants first met November 9.</p>
+          </div>
+        </li>
+        <li class="tl-item" style="min-width: 0">
+          <p style="margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #9C6309">December 2026</p>
+          <div class="tl-track" style="position: relative; height: 26px; margin: 12px 0 18px">
+            <span class="tl-seg tl-seg-future" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 11px; height: 4px; background: repeating-linear-gradient(90deg, #AAB4B0 0 10px, transparent 10px 16px)"></span>
+            <span aria-hidden="true" style="position: absolute; left: -4px; top: 0; width: 26px; height: 26px; border-radius: 50%; background: #9C6309; box-shadow: 0 0 0 5px #F3E3C8"></span>
+          </div>
+          <div style="padding-right: 24px">
+            <h3 style="margin: 0 0 10px; font-family: 'Public Sans', system-ui, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.2">Selecting a consultant</h3>
+            <p style="margin: 0; font-size: 15.5px; line-height: 1.55; color: #3E4D49">The Liaisons were introduced on December 1 and are choosing the planning consultant this month.</p>
+          </div>
+        </li>
+        <li class="tl-item" style="min-width: 0">
+          <p style="margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #566560">2027 &middot; Year-long process</p>
+          <div class="tl-track" style="position: relative; height: 26px; margin: 12px 0 18px">
+            <span class="tl-seg tl-seg-future" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 11px; height: 4px; background: repeating-linear-gradient(90deg, #AAB4B0 0 10px, transparent 10px 16px)"></span>
+            <span aria-hidden="true" style="position: absolute; left: 0; top: 4px; width: 18px; height: 18px; border-radius: 50%; background: #FFFFFF; border: 3px solid #AAB4B0; box-sizing: border-box"></span>
+          </div>
+          <div style="padding-right: 24px">
+            <h3 style="margin: 0 0 10px; font-family: 'Public Sans', system-ui, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.2">Planning with the community</h3>
+            <p style="margin: 0; font-size: 15.5px; line-height: 1.55; color: #3E4D49">Community conversations and a look at existing park conditions and projects.</p>
+          </div>
+        </li>
+        <li class="tl-item" style="min-width: 0">
+          <p style="margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #566560">Late 2027 &middot; Estimated</p>
+          <div class="tl-track" style="position: relative; height: 26px; margin: 12px 0 18px">
+            <span aria-hidden="true" style="position: absolute; left: 0; top: 4px; width: 18px; height: 18px; border-radius: 50%; background: #FFFFFF; border: 3px solid #AAB4B0; box-sizing: border-box"></span>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 10px; font-family: 'Public Sans', system-ui, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.2">Plan published</h3>
+            <p style="margin: 0; font-size: 15.5px; line-height: 1.55; color: #3E4D49">A public plan with ranked priorities, four to eight funding and programming opportunities, and a partnership to carry the work forward.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+
   <!-- Numbers + columns -->
-  <div style="background: #FFFFFF; border-top: 3px solid #0E4D52; border-bottom: 3px solid #0E4D52">
+  <div>
     <div style="max-width: 1160px; margin: 0 auto; padding: 52px 32px">
       <h2 style="margin: 0 0 32px; font-family: Archivo, sans-serif; font-size: 36px; line-height: 1.06; font-weight: 800; letter-spacing: -0.03em">How the project takes shape</h2>
 
@@ -104,10 +177,9 @@ a.footer-link:hover { color: #F0C178; }
         </div>
         <div style="flex: 1 1 300px; min-width: 0">
           <h3 style="margin: 0 0 14px; font-family: Archivo, sans-serif; font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #566560">Who decides</h3>
-          <p style="margin: 0 0 12px; font-size: 17.5px; line-height: 1.6; color: #3E4D49">A Steering Committee of residents and local organizations guides the planning process and selects the consultant. Committee members developed the criteria used to evaluate consultant proposals.</p>
-          <p style="margin: 0 0 12px; font-size: 17.5px; line-height: 1.6; color: #3E4D49">Residents also participate as Community Greening Liaisons, bringing local knowledge, lived experience, and trusted community relationships to inform the plan and connect the process with their neighbors.</p>
-          <p style="margin: 0 0 12px; font-size: 17.5px; line-height: 1.6; color: #3E4D49">Steering Committee members and Community Greening Liaisons are paid for their time.</p>
-          <p style="margin: 0; font-size: 17.5px; line-height: 1.6; color: #3E4D49"><a href="apply.html" style="font-weight: 700">Applications for Community Greening Liaisons and the planning consultant are now closed. New Liaisons will be introduced at the December 1 community meeting.</a></p>
+          <p style="margin: 0 0 12px; font-size: 17.5px; line-height: 1.6; color: #3E4D49">A Steering Committee of residents and local organizations guides the planning process. Committee members developed the criteria used to evaluate consultant proposals.</p>
+          <p style="margin: 0 0 12px; font-size: 17.5px; line-height: 1.6; color: #3E4D49">Community Greening Liaisons bring local knowledge, lived experience, and trusted relationships to the plan. They are choosing the planning consultant.</p>
+          <p style="margin: 0; font-size: 17.5px; line-height: 1.6"><a href="team.html" style="font-weight: 700">Meet our team</a></p>
         </div>
         <div style="flex: 1 1 300px; min-width: 0">
           <h3 style="margin: 0 0 14px; font-family: Archivo, sans-serif; font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #566560">What it produces</h3>
